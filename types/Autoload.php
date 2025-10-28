@@ -20,6 +20,7 @@ class User extends Authenticatable
 }
 
 /** @extends Factory<User> */
+///////
 class UserFactory extends Factory
 {
     protected $model = User::class;
